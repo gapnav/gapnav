@@ -10,7 +10,7 @@ Most of my work is in private client repositories, so there isn't much of it her
 
 **Side projects built with AI coding agents** (the agent wrote the code; I set the direction and checked the result):
 - [home_storage](https://github.com/gapnav/home_storage): a home inventory app, Rails 8 + React 19 + TypeScript
-- [easydiycalcs.com](https://easydiycalcs.com): DIY calculators, Astro + React
+- [easydiycalcs.com](https://easydiycalcs.com) and [easycarcalcs.com](https://easycarcalcs.com): calculator sites (DIY and car), Astro + React, in four languages
 - [Android apps](https://gapnav.com/apps/): Tickopus (a multi-timer) and Gearhorse (a car logbook)
 
 **Just for fun, written by hand before AI agents:**
